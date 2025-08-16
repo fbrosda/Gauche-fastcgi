@@ -5,3 +5,6 @@ config.log
 config.status
 configure
 configure~
+*.o
+*.so
+*.log
