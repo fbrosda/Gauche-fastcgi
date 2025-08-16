@@ -1,3 +1,14 @@
+This repository is a copy of Gauche-fastcgi at https://osdn.net/projects/gauche/
+by Kimura Fuyuki, which is no longer available.  You can view the original
+project page at the web archive:
+
+https://web.archive.org/web/20240229064915/https://osdn.net/projects/gauche/
+
+Besides the original code, this repository also incorporates some patches
+directly, which are necessary to build the module with modern gauche versions.
+
+------
+
 This is a Gauche extension module to use FastCGI.
 
 [Requirements]
